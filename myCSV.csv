@@ -1,0 +1,4 @@
+act0_castle_bridge_start,,"2,316914",,,,,,0,,,"=INDEX(SPLIT(A1; ""_""))"
+act0_castle_bridge_1,,"3,185652",,,,,,0,,,"=INDEX(SPLIT(A2; ""_""))"
+act0_castle_bridge_2,,"8,099254",,,,,,0,,,"=INDEX(SPLIT(A3; ""_""))"
+act0_castle_bridge_3,,"5,162445",,,,,,1,,,"=INDEX(SPLIT(A4; ""_""))"
