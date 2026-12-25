@@ -1,0 +1,34 @@
+{
+	"FileVersion": 3,
+	"Version": 24,
+	"VersionName": "5.0.3",
+	"FriendlyName": "Super Tool",
+	"Description": "A layered Unreal Engine runtime utility toolkit with stable C++ Core contracts and Blueprint adapters, supporting UDP, TCP, WebSocket, HTTP, Serial Port, JSON, CSV, QR Code, external files/images/WAV, directory watching, INI config, window control, and desktop system utilities.",
+	"Category": "Vino Studio",
+	"CreatedBy": "Vino",
+	"CreatedByURL": "https://vinofx.com",
+	"DocsURL": "https://supertool.vinofx.com/docs",
+	"MarketplaceURL": "https://fab.com/s/8cc2582d9a39",
+	"SupportURL": "https://supertool.vinofx.com/support",
+	"EngineVersion": "5.6.0",
+	"CanContainContent": false,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "SuperToolCore",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64"
+			]
+		},
+		{
+			"Name": "SuperTool",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64"
+			]
+		}
+	]
+}

@@ -2,6 +2,7 @@ Binaries
 DerivedDataCache
 Intermediate
 Saved
+Debugger
 .vscode
 .vs
 *.VC.db
