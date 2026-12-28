@@ -28,7 +28,15 @@
 		},
 		{
 			"Name": "GeneSplicer",
-			"Enabled": true
+			"Enabled": false
+		},
+		{
+			"Name": "Bridge",
+			"Enabled": false
+		},
+		{
+			"Name": "MetaHumanSDK",
+			"Enabled": false
 		}
 	]
 }
